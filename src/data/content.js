@@ -41,6 +41,7 @@ export const GALLERY = [
   { k: 'night_mode', t: 'Night Mode', s: 'Solar lighting', size: 'sm' },
   { k: 'growth_monitor', t: 'Crop Growth Monitor', s: 'Dashboard', size: 'sm' },
   { k: 'irrigation_tablet', t: 'Smart Irrigation Tablet', s: 'Live zones', size: 'sm' },
+  { k: 'irrigation_simulator', t: 'Irrigation System Simulator', s: '3D field model', size: 'lg' },
   { k: 'weather_control', t: 'Weather Control', s: 'Dynamic', size: 'sm' },
   { k: 'daynight_control', t: 'Day / Night Control', s: 'Environment', size: 'sm' },
   { k: 'training_room', t: 'Training Room', s: 'Learn', size: 'sm' },

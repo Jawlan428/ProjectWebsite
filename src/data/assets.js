@@ -16,6 +16,7 @@ import apple_notready from '../assets/apple_notready.jpg'
 import apple_ready from '../assets/apple_ready.jpg'
 import training_ext from '../assets/training_ext.jpg'
 import meeting_interior from '../assets/meeting_interior.jpg'
+import irrigation_simulator from '../assets/irrigation system simulator.png'
 
 export const ASSETS = {
   logo_mark,
@@ -35,6 +36,7 @@ export const ASSETS = {
   apple_ready,
   training_ext,
   meeting_interior,
+  irrigation_simulator,
 }
 
 export default ASSETS
